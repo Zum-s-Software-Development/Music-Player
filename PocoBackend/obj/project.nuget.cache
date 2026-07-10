@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "dgSpecHash": "/Y5tmWovOLI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\PC-Master-Race\\Documents\\Mp3Player\\PocoBackend\\PocoBackend.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\PC-Master-Race\\.nuget\\packages\\common.logging\\3.4.1\\common.logging.3.4.1.nupkg.sha512",
+    "C:\\Users\\PC-Master-Race\\.nuget\\packages\\common.logging.core\\3.4.1\\common.logging.core.3.4.1.nupkg.sha512",
+    "C:\\Users\\PC-Master-Race\\.nuget\\packages\\inthehand.net.bluetooth\\4.2.4\\inthehand.net.bluetooth.4.2.4.nupkg.sha512",
+    "C:\\Users\\PC-Master-Race\\.nuget\\packages\\ipnetwork2\\2.1.2\\ipnetwork2.2.1.2.nupkg.sha512",
+    "C:\\Users\\PC-Master-Race\\.nuget\\packages\\makaretu.dns\\2.0.1\\makaretu.dns.2.0.1.nupkg.sha512",
+    "C:\\Users\\PC-Master-Race\\.nuget\\packages\\makaretu.dns.multicast\\0.27.0\\makaretu.dns.multicast.0.27.0.nupkg.sha512",
+    "C:\\Users\\PC-Master-Race\\.nuget\\packages\\microsoft.netcore.platforms\\1.1.0\\microsoft.netcore.platforms.1.1.0.nupkg.sha512",
+    "C:\\Users\\PC-Master-Race\\.nuget\\packages\\naudio\\2.3.0\\naudio.2.3.0.nupkg.sha512",
+    "C:\\Users\\PC-Master-Race\\.nuget\\packages\\naudio.asio\\2.3.0\\naudio.asio.2.3.0.nupkg.sha512",
+    "C:\\Users\\PC-Master-Race\\.nuget\\packages\\naudio.core\\2.3.0\\naudio.core.2.3.0.nupkg.sha512",
+    "C:\\Users\\PC-Master-Race\\.nuget\\packages\\naudio.midi\\2.3.0\\naudio.midi.2.3.0.nupkg.sha512",
+    "C:\\Users\\PC-Master-Race\\.nuget\\packages\\naudio.wasapi\\2.3.0\\naudio.wasapi.2.3.0.nupkg.sha512",
+    "C:\\Users\\PC-Master-Race\\.nuget\\packages\\naudio.winforms\\2.3.0\\naudio.winforms.2.3.0.nupkg.sha512",
+    "C:\\Users\\PC-Master-Race\\.nuget\\packages\\naudio.winmm\\2.3.0\\naudio.winmm.2.3.0.nupkg.sha512",
+    "C:\\Users\\PC-Master-Race\\.nuget\\packages\\netstandard.library\\1.6.1\\netstandard.library.1.6.1.nupkg.sha512",
+    "C:\\Users\\PC-Master-Race\\.nuget\\packages\\simplebase\\1.3.1\\simplebase.1.3.1.nupkg.sha512",
+    "C:\\Users\\PC-Master-Race\\.nuget\\packages\\tmds.libc\\0.2.0\\tmds.libc.0.2.0.nupkg.sha512",
+    "C:\\Users\\PC-Master-Race\\.nuget\\packages\\microsoft.windows.sdk.net.ref\\10.0.19041.57\\microsoft.windows.sdk.net.ref.10.0.19041.57.nupkg.sha512"
+  ],
+  "logs": []
+}
